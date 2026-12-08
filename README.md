@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/ashan_github_header.png"
+  <img src="assets/image.png"
        width="100%"
        alt="Ashan Akalanka Header"/>
 </div>
