@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="assets/ashan_github_header.png"
+       width="100%"
+       alt="Ashan Akalanka Header"/>
+</div>
+
+<br/>
 
 <div align="center">
 
@@ -124,16 +131,6 @@
 <div align="left">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AshanAkalanka&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF" alt="GitHub contribution activity graph" />
 </div>
-
-<br/>
-
-## 🔝 Top Contributed Repositories
-
-<p align="left">
-  <img width="55%" src="https://github-contributor-stats.vercel.app/api?username=AshanAkalanka&limit=4&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
-</p>
-
-<div align="center">
 
 <br/>
 
