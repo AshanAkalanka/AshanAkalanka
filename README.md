@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="assets/image.png"
        width="100%"
@@ -115,21 +114,12 @@
 
 <br/>
 
-
 ## 📊 GitHub Analytics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=AshanAkalanka&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github"
-    width="65%"
-    alt="GitHub statistics"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshanAkalanka&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"
-    width="65%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AshanAkalanka&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9"
+    width="42%"
     alt="Most used languages"
   />
 </p>
@@ -153,15 +143,27 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AshanAkalanka&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=FFFFFF"
-    width="65%"
-    alt="GitHub contribution activity graph"
-  />
+  <a href="https://gitshine.com/stats/AshanAkalanka">
+    <img
+      src="https://gitshine.com/card/AshanAkalanka?theme=tokyonight"
+      width="80%"
+      alt="AshanAkalanka's GitHub stats"
+    />
+  </a>
 </p>
 
 <br/>
 
+<h2>🎯 Currently Working On</h2>
+
+<ul>
+  <li>🤖 Developing AI-powered applications.</li>
+  <li>💻 Building full-stack web applications.</li>
+  <li>🧠 Exploring AI agents and LLM integrations.</li>
+  <li>🌱 Improving software engineering skills.</li>
+</ul>
+
+<br/>
 
 <div align="center">
 
