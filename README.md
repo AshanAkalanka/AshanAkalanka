@@ -134,6 +134,8 @@
 
 <br/>
 
+<div align="center">
+  
 ## 🌐 Connect With Me
 
 <p>Let's connect, collaborate and build something amazing!</p>
