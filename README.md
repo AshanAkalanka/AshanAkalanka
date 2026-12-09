@@ -154,18 +154,6 @@
 
 <br/>
 
-<h2>🎯 Currently Working On</h2>
-
-<ul>
-  <li>🤖 Developing AI-powered applications.</li>
-  <li>💻 Building full-stack web applications.</li>
-  <li>🧠 Exploring AI agents and LLM integrations.</li>
-  <li>🌱 Improving software engineering skills.</li>
-</ul>
-
-<br/>
-
-
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -185,6 +173,17 @@
     />
   </picture>
 </div>
+
+<br/>
+
+<h2>🎯 Currently Working On</h2>
+
+<ul>
+  <li>🤖 Developing AI-powered applications.</li>
+  <li>💻 Building full-stack web applications.</li>
+  <li>🧠 Exploring AI agents and LLM integrations.</li>
+  <li>🌱 Improving software engineering skills.</li>
+</ul>
 
 <br/>
 
