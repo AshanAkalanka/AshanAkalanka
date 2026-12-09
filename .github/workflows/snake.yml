@@ -23,8 +23,7 @@ jobs:
         with:
           github_user_name: AshanAkalanka
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+           dist/github-snake.svg?color_snake=7AA2F7&color_dots=#16161E,#292E42,#3B4261,#545C7E,#BB9AF7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
