@@ -181,7 +181,7 @@
     <img
       alt="GitHub Contribution Snake"
       src="https://raw.githubusercontent.com/AshanAkalanka/AshanAkalanka/output/github-snake.svg"
-      width="65%"
+      width="100%"
     />
   </picture>
 </div>
